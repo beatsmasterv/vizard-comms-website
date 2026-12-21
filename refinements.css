@@ -1,0 +1,13 @@
+/* Refinements: accessibility, readability. Loaded after styles.css. */
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.menu-toggle:focus-visible,.nav-contact:focus-visible{outline-offset:2px}
+.eyebrow{font-size:11px}
+.dark-eyebrow{color:#7a5f3a}                 /* was ~3.7:1 on paper, now ~5.2:1 */
+.strip-inner{font-size:13px}
+.strip-inner span{color:#8a6f4c}
+.service-list article>span{color:#7a6a52;font-size:12px}
+.coming-soon{color:#5a5a54;font-size:13px}
+.footer-bottom,.pending{color:#a1a29b;font-size:12px}
+.footer-top>a:last-child{color:#c4c4bf}
+@media(max-width:760px){.strip-inner{font-size:12px}}
+@media print{.site-header,.menu-toggle,.skip-link{display:none}body{background:#fff;color:#000}}
