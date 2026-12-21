@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vizardcomms.co.uk/sitemap.xml
